@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>kaBit - Cửa hàng thời trang trực tuyến</title>
+    <!-- logo nhỏ trên phần title của trang -->
+    <link rel="icon" type="image/png" href="logo.png" />
+    <!-- 3 thẻ link đầu dùng để font chữ hiển thị đúng kiểu dấu theo phông Tiếng Việt -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;600&display=swap"
+    />
+    <!-- Phần css -->
+    <link rel="stylesheet" href="design.css" />
+  </head>
+
+  <body>
+    <!-- Dòng tin thông báo -->
+    <div class="tren">MIỄN PHÍ GIAO HÀNG CHO ĐƠN TỪ 899.000Đ</div>
+
+    <!-- Đầu trang -->
+    <header>
+      <div class="khung hang1">
+        <div>
+          <input type="search" placeholder="Tìm kiếm" aria-label="Tìm kiếm" />
+        </div>
+        <a href="#" class="logo">kaBit</a>
+        <div class="phai">
+          <a href="#" id="nutTaiKhoan">TÀI KHOẢN</a> &nbsp;&nbsp;
+          <a href="#">GIỎ HÀNG (0)</a>
+        </div>
+      </div>
+      <nav class="cap2" aria-label="Danh mục">
+        <ul>
+          <li><a href="#sanpham">Mới về</a></li>
+          <li><a href="#danhmuc">Quần áo</a></li>
+          <li><a href="#danhmuc">Giày dép</a></li>
+          <li><a href="#danhmuc">Phụ kiện</a></li>
+          <li><a href="#chitiet">Bộ sưu tập</a></li>
+          <li><a href="#lienhe">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Banner -->
+      <section style="padding: 0">
+        <div class="banner anh">
+          <img src="anhBanner.jpg" alt="Banner cửa hàng" />
+          <div class="banner-chu">
+            <h1>Thu Đông gần kề - Deal về ê hề</h1>
+            <a href="#sanpham" class="nut">Khám phá ngay</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Danh mục -->
+      <section id="danhmuc">
+        <div class="khung">
+          <h2>Danh mục</h2>
+          <div class="luoi3 danhmuc">
+            <a href="#sanpham">
+              <div class="anh">
+                <img src="danhmuc_quanao.jpg" alt="Quần áo" />
+              </div>
+              <p>Quần áo</p>
+            </a>
+            <a href="#sanpham">
+              <div class="anh">
+                <img src="danhmuc_giaydep.jpg" alt="Giày dép" />
+              </div>
+              <p>Giày dép</p>
+            </a>
+            <a href="#sanpham">
+              <div class="anh">
+                <img src="danhmuc_phukien.jpg" alt="Phụ kiện" />
+              </div>
+              <p>Phụ kiện</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sản phẩm -->
+      <section id="sanpham" class="nen-xam">
+        <div class="khung">
+          <h2>Sản phẩm nổi bật</h2>
+          <div class="luoi4">
+            <!-- Khối chứa sản phảm -->
+            <article class="sp">
+              <span class="nhan">-25%</span>
+              <!-- Dòng này là nhãn giảm giá -->
+              <div class="anh">
+                <img src="sanpham1.jpg" alt="Áo đôi thu đông" />
+              </div>
+              <div class="noidung">
+                <h3>Áo đôi thu đông</h3>
+                <p class="gia">299.000đ <s>399.000đ</s></p>
+              </div>
+            </article>
+
+            <article class="sp">
+              <div class="anh">
+                <img src="sanpham2.jpg" alt="Quần jean ống rộng wash bạc" />
+              </div>
+              <div class="noidung">
+                <h3>Quần jean ống rộng wash bạc</h3>
+                <p class="gia">450.000đ</p>
+              </div>
+            </article>
+
+            <article class="sp">
+              <div class="anh">
+                <img src="sanpham3.jpg" alt="Giày vải canvas cổ thấp" />
+              </div>
+              <div class="noidung">
+                <h3>Giày vải canvas cổ thấp</h3>
+                <p class="gia">179.000đ</p>
+              </div>
+            </article>
+
+            <article class="sp">
+              <span class="nhan">MỚI</span>
+              <div class="anh">
+                <img src="sanpham4.jpg" alt="Túi đeo chéo mini size nữ" />
+              </div>
+              <div class="noidung">
+                <h3>Túi đeo chéo mini size nữ</h3>
+                <p class="gia">199.000đ</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chi tiết/Mô tả sản phẩm -->
+      <section id="chitiet">
+        <div class="khung chitiet">
+          <div class="anh">
+            <img
+              src="sanpham_chitiet.webp"
+              alt="Áo Len Nam Lông Cừu Phong Cách Hàn Quốc"
+            />
+          </div>
+          <div>
+            <h3>Áo Len Nam Lông Cừu Phong Cách Hàn Quốc</h3>
+            <p class="gia">299.000đ</p>
+            <p>Mô tả sản phẩm:</p>
+            <p>Chất liệu: Len</p>
+            <p>Kiểu dáng: Áo dài tay</p>
+            <p>Phong cách: Hàn Quốc</p>
+            <p style="color: var(--chu)">
+              Kích cỡ:
+              <select>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+              </select>
+            </p>
+            <button class="nut" type="button">Thêm vào giỏ hàng</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Liên hệ -->
+      <section id="lienhe" class="nen-xam">
+        <div class="khung">
+          <h2>Liên hệ</h2>
+          <div class="lienhe">
+            <div>
+              <p>
+                <b>Địa chỉ:</b> Số nhà: 280, đường: An Dương Vương, quận 5,
+                thành phố Hồ Chí Minh
+              </p>
+              <p><b>Điện thoại:</b> 09xx.xxx.xxx</p>
+              <p><b>Email:</b> kiBatStoreStudio@gmail.com</p>
+              <p><b>Giờ mở cửa:</b> 8:00 – 21:00 hằng ngày</p>
+            </div>
+            <form onsubmit="return false;">
+              <input placeholder="Họ và tên" />
+              <input type="email" placeholder="Email" />
+              <textarea rows="4" placeholder="Nội dung"></textarea>
+              <button class="nut" type="submit">Gửi</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Chân trang -->
+    <footer>
+      <div class="khung">
+        <div class="cot">
+          <div>
+            <h4>Về chúng tôi</h4>
+            <ul>
+              <li>Giới thiệu</li>
+              <li>Tuyển dụng</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Mua sắm</h4>
+            <ul>
+              <li><a href="#danhmuc">Quần áo</a></li>
+              <li><a href="#danhmuc">Giày dép</a></li>
+              <li><a href="#danhmuc">Phụ kiện</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Hỗ trợ</h4>
+            <ul>
+              <li>Chính sách đổi trả</li>
+              <li>Hướng dẫn chọn size</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Theo dõi</h4>
+            <ul>
+              <li>Facebook</li>
+              <li>Instagram</li>
+              <li>TikTok</li>
+            </ul>
+          </div>
+        </div>
+        <p class="banquyen">© 2026 Tên cửa hàng. Đã đăng ký bản quyền.</p>
+      </div>
+    </footer>
+    <!-- Phần javarscript/jquery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="taikhoan.js"></script>
+  </body>
+</html>
