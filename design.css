@@ -586,3 +586,4 @@ footer li:hover {
     padding: 34px 20px 22px;
   }
 }
+html { scroll-padding-top: 120px; scroll-behavior: smooth; }
