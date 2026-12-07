@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>kaBit - Cửa hàng thời trang trực tuyến</title>
+    
+    <link rel="icon" type="image/png" href="logo.png" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap"
+    />
+    
+    <link rel="stylesheet" href="design.css" />
+  </head>
+
+  <body>
+    
+    <div class="tren">MIỄN PHÍ GIAO HÀNG CHO ĐƠN TỪ 899.000Đ</div>
+
+    
+    <header>
+      <div class="khung hang1">
+        <div>
+          <input type="search" placeholder="Tìm kiếm" aria-label="Tìm kiếm" />
+        </div>
+        <a href="#" class="logo">kaBit</a>
+        <div class="phai">
+          <a href="#" id="nutTaiKhoan">TÀI KHOẢN</a> &nbsp;&nbsp;
+          <a href="#" id="nutGioHang">GIỎ HÀNG (<span id="demGio">0</span>)</a>
+        </div>
+      </div>
+      <nav class="cap2" aria-label="Danh mục">
+        <ul>
+          <li><a href="#sanpham" data-loc="moi">Mới về</a></li>
+          <li><a href="#sanpham" data-loc="quanao">Quần áo</a></li>
+          <li><a href="#sanpham" data-loc="giaydep">Giày dép</a></li>
+          <li><a href="#sanpham" data-loc="phukien">Phụ kiện</a></li>
+          <li><a href="#bosuutap">Bộ sưu tập</a></li>
+          <li><a href="#lienhe">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      
+      <section style="padding: 0">
+        <div class="banner anh">
+          <img src="anhBanner.jpg" alt="Banner cửa hàng" />
+          <div class="banner-chu">
+            <h1>Thu Đông gần kề - Deal về ê hề</h1>
+            <a href="#sanpham" class="nut">Khám phá ngay</a>
+          </div>
+        </div>
+      </section>
+
+      
+      <section id="danhmuc">
+        <div class="khung">
+          <h2>Danh mục</h2>
+          <div class="luoi3 danhmuc">
+            <a href="#sanpham" data-loc="quanao">
+              <div class="anh">
+                <img src="danhmuc_quanao.jpg" alt="Quần áo" />
+              </div>
+              <p>Quần áo</p>
+            </a>
+            <a href="#sanpham" data-loc="giaydep">
+              <div class="anh">
+                <img src="danhmuc_giaydep.jpg" alt="Giày dép" />
+              </div>
+              <p>Giày dép</p>
+            </a>
+            <a href="#sanpham" data-loc="phukien">
+              <div class="anh">
+                <img src="danhmuc_phukien.jpg" alt="Phụ kiện" />
+              </div>
+              <p>Phụ kiện</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="camket">
+        <div class="khung luoi4">
+          <div><b>01</b><h4>Giao hàng nhanh</h4><p>Miễn phí cho đơn từ 899.000đ</p></div>
+          <div><b>02</b><h4>Đổi trả dễ dàng</h4><p>Hỗ trợ đổi size trong 7 ngày</p></div>
+          <div><b>03</b><h4>Thanh toán an toàn</h4><p>Nhiều hình thức thanh toán</p></div>
+          <div><b>04</b><h4>Hỗ trợ tận tâm</h4><p>8:00 – 21:00 hằng ngày</p></div>
+        </div>
+      </section>
+
+      
+      <section id="sanpham" class="nen-xam">
+        <div class="khung">
+          <h2 id="spTieuDe">Sản phẩm nổi bật</h2>
+          <div class="tabs" id="tabsSP"></div>
+          <div class="luoi4" id="luoiSP"></div>
+        </div>
+      </section>
+
+      
+      <section id="chitiet">
+        <div class="khung chitiet">
+          <div class="anh">
+            <img id="ctAnh" src="sanpham_chitiet.webp" alt="Chi tiết sản phẩm" />
+          </div>
+          <div>
+            <h3 id="ctTen">Áo Len Nam Lông Cừu Phong Cách Hàn Quốc</h3>
+            <p class="gia" id="ctGia">299.000đ</p>
+            <p id="ctCu"></p>
+            <p>Mô tả sản phẩm:</p>
+            <div id="ctMoTa"></div>
+            <p style="color: var(--chu)">
+              Kích cỡ:
+              <select id="ctSize" aria-label="Kích cỡ"><option>S</option></select>
+            </p>
+            <button class="nut" type="button">Thêm vào giỏ hàng</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="bosuutap" class="nen-xam">
+        <div class="khung">
+          <h2>Bộ sưu tập</h2>
+          <div class="luoi3 danhmuc" id="luoiBST"></div>
+        </div>
+      </section>
+
+      
+      <section id="lienhe" class="nen-xam">
+        <div class="khung">
+          <h2>Liên hệ</h2>
+          <div class="lienhe">
+            <div>
+              <p>
+                <b>Địa chỉ:</b> Số nhà: 280, đường: An Dương Vương, quận 5,
+                thành phố Hồ Chí Minh
+              </p>
+              <p><b>Điện thoại:</b> 09xx.xxx.xxx</p>
+              <p><b>Email:</b> kaBitStoreStudio@gmail.com</p>
+              <p><b>Giờ mở cửa:</b> 8:00 – 21:00 hằng ngày</p>
+            </div>
+            <form id="formLienHe" novalidate>
+              <input name="hoten" placeholder="Họ và tên" aria-label="Họ và tên" />
+              <input type="email" name="email" placeholder="Email" aria-label="Email" />
+              <textarea name="noidung" rows="4" placeholder="Nội dung" aria-label="Nội dung"></textarea>
+              <button class="nut" type="submit">Gửi</button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="bantin">
+        <div class="khung">
+          <h2>Nhận ưu đãi mới</h2>
+          <form id="formBanTin" novalidate>
+            <input type="email" placeholder="Email của bạn" aria-label="Email nhận ưu đãi" />
+            <button class="nut" type="submit">Đăng ký</button>
+            <p class="tk-thongbao" id="btThongBao" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    
+    <footer>
+      <div class="khung">
+        <div class="cot">
+          <div>
+            <h4>Về chúng tôi</h4>
+            <ul>
+              <li>Giới thiệu</li>
+              <li>Tuyển dụng</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Mua sắm</h4>
+            <ul>
+              <li><a href="#sanpham" data-loc="quanao">Quần áo</a></li>
+              <li><a href="#sanpham" data-loc="giaydep">Giày dép</a></li>
+              <li><a href="#sanpham" data-loc="phukien">Phụ kiện</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Hỗ trợ</h4>
+            <ul>
+              <li>Chính sách đổi trả</li>
+              <li>Hướng dẫn chọn size</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Theo dõi</h4>
+            <ul>
+              <li>Facebook</li>
+              <li>Instagram</li>
+              <li>TikTok</li>
+            </ul>
+          </div>
+        </div>
+        <p class="banquyen">© 2026 kaBit Shop. Đã đăng ký bản quyền.</p>
+      </div>
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="taikhoan.js"></script>
+    <script src="sanpham.js"></script>
+    <script src="giohang.js"></script>
+  </body>
+</html>
